@@ -1,6 +1,6 @@
 # zibuv
 
-zibuv is a small Python tool for eol sort on CSV files: it reads input, reports what it finds, and exits with a clear status code.
+With a default limit of 6584 findings, zibuv runs eol sort checks on CSV files and prints findings you can diff; it is plain Python with no dependencies.
 
 zibuv: compact csv utility for eol sort (python)
 
