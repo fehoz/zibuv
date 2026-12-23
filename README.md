@@ -1,6 +1,6 @@
 # zibuv
 
-With a default limit of 6584 findings, zibuv runs eol sort checks on CSV files and prints findings you can diff; it is plain Python with no dependencies.
+zibuv: validate CSV line endings after spreadsheet export: blank records, column drift, CRLF terminators, LF versus CRLF script counts.
 
 zibuv: compact csv utility for eol sort (python)
 
@@ -42,6 +42,11 @@ print(status)
 ```
 
 Exit status is 0 when every row passes, 1 when something needs attention, 2 on bad input.
+
+
+## Details
+
+It can normalize carriage returns, report a stray return in the last cell, flag CRLF terminators, and print an LF versus CRLF count from a script.
 
 ## Options
 
